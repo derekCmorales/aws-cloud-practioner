@@ -1,0 +1,17 @@
+{
+  "name": "aws-foundations-academy",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev",
+    "build": "cf build",
+    "deploy": "cf deploy",
+    "check": "node scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-rc.0",
+    "cf": "^1.0.0-rc.6",
+    "vite": "^8.4.0"
+  }
+}

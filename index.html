@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS Foundations Academy — Cloud Practitioner & AI Practitioner</title>
+<meta name="description" content="Free, original learning platform for the AWS Certified Cloud Practitioner (CLF-C02) and AWS Certified AI Practitioner (AIF-C01) exams: lessons, animated diagrams, practice exams, flashcards and cheat sheets.">
+<link rel="icon" href="/icons/architecture-group/AWSCloudlogo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;550;600;650;700;750;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/css/app.css">
+<script>try{var t=localStorage.getItem("saa-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}</script>
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#/">
+    <span class="brand-mark">AWS</span>
+    <span class="brand-text"><b>Foundations</b> Academy</span>
+  </a>
+  <div class="track-switch" role="tablist" aria-label="Exam">
+    <button data-track="clf" type="button"><b>CLF-C02</b><span>Cloud Practitioner</span></button>
+    <button data-track="aif" type="button"><b>AIF-C01</b><span>AI Practitioner</span></button>
+  </div>
+  <nav class="nav">
+    <a href="#/" data-nav="home"><i>◆</i><span>Dashboard</span></a>
+    <a href="#/learn" data-nav="learn"><i>▤</i><span>Learn</span></a>
+    <a href="#/labs" data-nav="labs"><i>▶</i><span>Visual Labs</span></a>
+    <a href="#/practice" data-nav="practice"><i>✎</i><span>Practice</span></a>
+    <a href="#/flashcards" data-nav="flashcards"><i>❏</i><span>Flashcards</span></a>
+    <a href="#/cheats" data-nav="cheats"><i>⇄</i><span>Cheat Sheets</span></a>
+    <a href="#/strategy" data-nav="strategy"><i>★</i><span>Exam Strategy</span></a>
+    <a href="#/vouchers" data-nav="vouchers"><i>✦</i><span>Free voucher</span></a>
+  </nav>
+  <div class="sidebar-foot">
+    <button class="theme-btn" id="themeBtn" type="button">☾ Dark mode</button>
+    <div class="ready-mini" id="readyMini"></div>
+    <small>Original content for study. Not affiliated with AWS.</small>
+  </div>
+</aside>
+<main id="app" class="main" tabindex="-1"></main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
